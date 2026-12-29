@@ -77,7 +77,7 @@ Options are case sensitive, so capital letters have to be respected.
 	Number of updates to show per page in the systray applet sub-menus. Setting this option to "0" disables the pagination completely (show the entire updates list in a single page). Defaults to 0. Note that the systray applet must be restarted for any change made to this option to take effect.
 
 *TrayIconStyle=[Style / Color]*
-	Style to be used for the systray applet icon. Valid values are the available style / color variants for the icon set, listed in https://github.com/Antiz96/arch-update/blob/main/res/icons/README.md. Defaults to "blue". Note that the systray applet must be refreshed for any change made to this option to take effect (which can be done by running a check for update or simply running `arch-update`).
+	Style to be used for the systray applet icon. Valid values are `blue`, `light`, `dark`, and `punk` (see also https://github.com/Antiz96/arch-update/blob/main/res/icons/README.md). Defaults to "blue". Note that the systray applet must be refreshed for any change made to this option to take effect (which can be done by running a check for update or simply running `arch-update`).
 
 *ColorblindMode*
 	Change systray applet icon update variants to a colorblind-friendly yellow. Note that the systray applet must be refreshed after enabling or disabling this option for the change to take effect (which can be done by running a check for update or simply running `arch-update`).

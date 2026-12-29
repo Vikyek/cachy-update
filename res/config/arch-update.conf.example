@@ -20,5 +20,6 @@
 #DiffProg=$DIFFPROG
 #ShowTrayWhenRelevant
 #TrayUpdatesPerPage=0
+# Available styles: blue, light, dark, punk
 #TrayIconStyle=blue
 #ColorblindMode

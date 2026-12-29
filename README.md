@@ -148,7 +148,7 @@ By default, a check is performed **at boot and then once a day**. The check cycl
 ### Screenshots
 
 Once started, the systray applet appears in the systray area of your panel.  
-It is the first icon on the left in the screenshot below (note that there are [different color variants available](https://github.com/Antiz96/arch-update/blob/main/res/icons/README.md) for it):
+It is the first icon on the left in the screenshot below (note that there are [different color variants available](https://github.com/Antiz96/arch-update/blob/main/res/icons/README.md), including `blue`, `light`, `dark`, and `punk` in this fork):
 
 ![icon](https://github.com/user-attachments/assets/ec5f4ab7-7eb0-4c41-8b2b-9983e789d516)
 
